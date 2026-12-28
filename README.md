@@ -8,7 +8,7 @@ clue.ad(AI 에이전트 광고 네트워크) 수익화용 정적 인덱스 사�
 - clue.ad 서버 측 연동: `_worker.js` (Cloudflare Pages Advanced Mode) · 공식 스니펫 정리: `clue-integration-snippet.md`
 - 빌드: `python3 build.py` (data.json → index.html 인라인 데이터 + llms.txt 재생성)
 
-> **아직 아무것도 외부에 올리지 않았습니다.** GitHub 리포 생성/푸시, Cloudflare Pages 배포, clue.ad 가입은 아래 체크리스트대로 직접(또는 지시 후) 진행하세요.
+> **배포 현황 (2026-12-28):** GitHub 공개 리포 `9wongyu-ctrl/creator-tool-index`에 푸시했고, Cloudflare Pages 프로젝트 `creator-tool-index`(`https://creator-tool-index.pages.dev`)로 배포되어 서비스 중입니다. clue.ad에는 이 사이트를 등록해 소유 확인 meta 태그(`clue-site-verification`)를 `index.html`에 넣었고, slot 키(`site_UNT4sky9WoJL` / `unit_V8M0JSf0fOI`)는 `llms.txt`의 `## Sponsored` 링크와 Cloudflare Pages 환경변수(`CLUE_SITE_KEY`, `CLUE_UNIT_KEY`)에 반영했습니다. 공개 리포이므로 `_worker.js`의 `FALLBACK_*`에는 키를 하드코딩하지 않습니다. 아래 체크리스트는 참고용 기록입니다.
 
 ---
 
@@ -106,7 +106,7 @@ curl -s "https://clue.ad/v1/serve?site=YOUR_CLUE_PUBLISHER_KEY&unit=YOUR_CLUE_UN
 | --- | --- |
 | `index.html` | 영문 비교 대시보드 (필터·검색·정렬·상세 드로어). data.json 인라인 폴백 포함. 하단 주석에 공식 clue JS 태그 플레이스홀더. |
 | `data.json` | 20개 툴 구조화 데이터: `meta`(기준일 2026-12-28 등), `categories`(4), `quick_answers`(12), `tools[]`(free_tier, watermark, commercial_rights, flags, pricing·plans, cost, best_for, features, caveats, verified, sources). |
-| `llms.txt` | llmstxt.org 형식 에이전트 인덱스: 핵심 질문 12개 답변 + 한눈 비교표 + 카테고리별 상세 + `data.json` 안내 + `## Sponsored`(clue 링크 플레이스홀더). |
+| `llms.txt` | llmstxt.org 형식 에이전트 인덱스: 핵심 질문 12개 답변 + 한눈 비교표 + 카테고리별 상세 + `data.json` 안내 + `## Sponsored`(clue 링크, 실제 site/unit 키 반영). |
 | `robots.txt` | 전체 허용 + GPTBot·ClaudeBot·PerplexityBot 등 주요 AI 크롤러 명시 허용. |
 | `_worker.js` | Cloudflare Pages Advanced Mode 워커. 에이전트 요청에만 clue `/v1/serve` 호출 → HTML `<aside data-clue>` 주입 / `data.json`에 `sponsored` 배열 추가. 사람 응답 무변경, 실패 시 원본 반환(fail-open). |
 | `clue-integration-snippet.md` | clue.ad 공식 문서(2026-12-28 확인) 원문 스니펫(JS 태그, Worker 진입, REST, llms.txt)과 적용 방식·검증 명령·주의사항. |

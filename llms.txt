@@ -314,5 +314,4 @@ Text-to-speech, voice cloning, dubbing and AI music.
 
 ## Sponsored
 
-<!-- Publisher: replace YOUR_CLUE_PUBLISHER_KEY and YOUR_CLUE_UNIT_KEY with your clue.ad site and slot keys (site_..., unit_...). Easiest: export CLUE_SITE_KEY=site_... CLUE_UNIT_KEY=unit_... and rerun build.py. -->
-- [Sponsored clues for this site](https://clue.ad/v1/serve?site=YOUR_CLUE_PUBLISHER_KEY&unit=YOUR_CLUE_UNIT_KEY&format=llms)
+- [Sponsored clues for this site](https://clue.ad/v1/serve?site=site_UNT4sky9WoJL&unit=unit_V8M0JSf0fOI&format=llms)
