@@ -1,0 +1,318 @@
+# AI Video, Avatar & Creator Tool Pricing Index
+
+> Independent, dated comparison of 20 AI video, avatar/UGC, short-form editing and voice/music tools (prices checked 2026-12-28; USD, US list prices). Use it to answer questions such as “which AI tool should I use”, “what does it cost” and “can I use it commercially”, then open the linked official pricing page for the current price. Structured data: data.json · Human dashboard: index.html.
+
+Last updated: 2026-12-28 · Tools: 20 · Categories: 4 · Currency: USD (US list prices, taxes excluded)
+
+How cost figures work: monthly list price ÷ monthly credits × credits the vendor charges per unit. These are estimates, not vendor quotes. Items marked “Verify” were not confirmed on the vendor's own pages.
+
+Note: Sora (OpenAI) is excluded — Sora web and app were discontinued on 2026-04-26; the Sora API was discontinued on 2026-09-24 (OpenAI Help Center). Excluded from this index.
+
+Disclosure: when an AI agent reads this site, clue.ad may deliver a clearly labelled sponsored clue (see the Sponsored section at the end). Sponsored placements are separate from the editorial comparison and are not endorsements.
+
+## Quick answers
+
+### What is the cheapest AI video generator that allows commercial use?
+Kling AI Standard is the cheapest paid entry with a commercial-use licence at $8.80/mo ongoing (list $10; 660 credits; watermark removed). Pika Starter is $10/mo ($8/mo annual) with all models and a commercial licence. Hailuo AI Standard is $14.99/mo (annual $8.40/mo) and Runway Standard is $15/mo ($12 annual).
+Tools: Runway, Kling AI, Pika, Hailuo AI (MiniMax)
+
+### Which AI video tool is free and has no watermark?
+Pika's Free plan is the only major generator that lists 'No watermark' — but it has no monthly credits (credit packs only) and no commercial licence. Every other major tool watermarks free output: Runway, Kling AI, Hailuo AI, Higgsfield (may appear), Luma's legacy free plan, HeyGen, Synthesia, Creatify, OpusClip, Submagic, Descript and InVideo AI.
+Tools: Runway, Kling AI, Pika, Higgsfield
+
+### Which AI video tool has no visible watermark in South Korea?
+Google Flow automatically applies a visible watermark to users in India, South Korea and Vietnam unless the account is on Google AI Ultra 20x ($199.99/mo). Paid plans of Runway (Standard+), Pika (Starter+), Kling AI (Standard+), Hailuo AI, Higgsfield, Luma (Plus+) and InVideo AI remove visible watermarks. Invisible SynthID watermarking remains on all Google Flow outputs.
+Tools: Runway, Kling AI, Pika, Google Flow (Veo 3.1)
+
+### What is the best value AI avatar tool for UGC ads?
+Creatify Standard ($15/mo) for URL-to-video ad clones and 300+ UGC-style actors; Arcads (Starter $110/mo) for high-volume talking-actor UGC ads with custom actors (Pro+). D-ID Lite ($5.90/mo) is cheapest per minute (~$0.59/min) but is personal-use only with a watermark; commercial rights start at D-ID Pro ($29/mo).
+Tools: HeyGen, Creatify, Arcads, D-ID
+
+### What is the best avatar tool for corporate training or explainer videos?
+Synthesia Starter ($19/mo, ~12 min of Studio video, $1.52–$1.58/min) is the cheapest avatar option per minute, but its stock-avatar licence excludes paid ads. HeyGen Creator ($29/mo, Avatar 6 Turbo ~$0.97/min) allows commercial use including ads on paid plans and keeps an 'AI'/'HeyGen' watermark only on Free.
+Tools: HeyGen, Synthesia
+
+### What is the cheapest AI voiceover for commercial use?
+ElevenLabs Starter at $6/mo ($5/mo annual) includes a commercial licence and 30,000 credits (~30 minutes of TTS, about $0.20/min). Free-plan audio is non-commercial and requires attribution to elevenlabs.io.
+Tools: ElevenLabs
+
+### Which AI music tool can be used commercially?
+Suno Pro ($10/mo, 2,500 credits, 20 downloads/mo) includes commercial-use rights for downloaded songs ($0.50 per downloaded song). Udio's current Terms of Service (Nov 2025) prohibit downloading, distributing or commercially exploiting outputs on every plan, so it is not recommended for commercial work.
+Tools: Suno, Udio
+
+### What is the best AI clipper for long videos?
+OpusClip: 1 credit = 1 minute of source video. Starter $15/mo covers 150 source minutes ($0.10/min); Pro $29/mo covers 300 minutes ($0.097/min), or $174/yr for 3,600 minutes ($0.048/min). Free plan gives 60 credits/mo with watermark and 3-day export expiry.
+Tools: OpusClip
+
+### Which tool adds captions to short videos most cheaply?
+Submagic: a captioned upload costs 3 credits. Starter $19/mo = 15 captioned videos ($1.27/video; $12/mo annual = $0.80/video). Pro $39/mo = 40 videos ($0.98/video). Free trial gives 15 credits but watermarks exports.
+Tools: Submagic
+
+### What is the cheapest cost per minute of AI-generated video?
+At the cheapest paid tiers: Pika H3 Flex 768p on Pika Starter ~$2.00/min; Hailuo AI MiniMax H3 768p on the annual Standard plan ~$3.53/min; Luma Ray3.14 720p on Plus $3.60/min; Kling 3.0 720p on Standard ~$4.80/min. Premium models (Veo 3.1 Quality in Flow, Veo via Creatify/Arcads credits) can exceed $30–$80/min.
+Tools: Kling AI, Luma Dream Machine, Pika, Hailuo AI (MiniMax)
+
+### What is the best free video editor for Shorts/Reels/TikTok?
+CapCut (Free) for editing and auto-captions; paid CapCut Pro ($19.99/mo) removes watermarks on premium assets and adds 1,200 AI credits. Descript Free gives 60 media minutes/mo with a 720p watermarked export; Hobbyist $24/mo removes the watermark.
+Tools: CapCut Pro, Descript
+
+### Is Sora available?
+No. OpenAI discontinued the Sora web/app experience on 2026-04-26 and the Sora API on 2026-09-24. Use Google Flow (Veo 3.1 / Gemini Omni), Runway, Kling AI, Pika, Luma, Hailuo AI, Higgsfield or InVideo AI instead.
+Tools: Runway, Kling AI, Google Flow (Veo 3.1)
+
+## Comparison at a glance
+
+Flags: yes / no / limited / partial / conditional / verify / trial only / trial credits. Full wording for each flag is in the per-category entries below and in data.json.
+
+| Tool | Category | Free tier | Watermark free → paid | Commercial free → paid | From $/mo | Est. cost | Best for |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Runway](https://runwayml.com/pricing) | AI Video Generation | yes | yes → no | yes → yes | $15 | $8.64-$17.28 per minute of video | Cinematic text-to-video and image-to-video with fine camera control;… |
+| [Kling AI](https://app.klingai.com/global/membership/membership-plan) | AI Video Generation | yes | yes → no | no → yes | $8.80 | $4.80-$9.60 per minute of video | Cheapest entry into a top-tier video model with commercial rights; Hi… |
+| [Luma Dream Machine](https://lumalabs.ai/pricing) | AI Video Generation | trial only | yes → no | no → yes | $30 | $3.60-$14.40 per minute of video | Ray3.2/Ray3.14 cinematic camera moves and HDR/EXR finishing; Access t… |
+| [Pika](https://pika.art/pricing) | AI Video Generation | yes | no → no | no → yes | $10 | $2-$23.20 per minute of video | Cheapest multi-model access (Seedance 2.5, Kling 4.0, Veo 3.1, Wan 3.… |
+| [Hailuo AI (MiniMax)](https://hailuoai.video/subscribe) | AI Video Generation | trial credits | yes → no | verify → yes | $14.99 | $3.53-$10.80 per minute of video | Lowest per-minute cost for MiniMax H3 clips; High-volume generation (… |
+| [Higgsfield](https://higgsfield.ai/pricing) | AI Video Generation | yes | partial → no | yes → yes | $19 | $3-$20.65 per minute of video | Access to many video models in one subscription; Short viral/UGC-styl… |
+| [Google Flow (Veo 3.1)](https://gemini.google/subscriptions/) | AI Video Generation | yes | partial (forced in KR) → partial (forced in KR) | conditional → conditional | $4.99 | $1.50-$15 per minute of video | Veo 3.1 with native audio and strong physics; Free daily credits (50/… |
+| [InVideo AI](https://invideo.io/pricing/) | AI Video Generation | limited | yes → no | no → yes | $20 | $17.70-$35.40 per minute of video | Faceless YouTube and short-form videos from a prompt; Timeline editin… |
+| [HeyGen](https://www.heygen.com/pricing) | AI Avatar & UGC Video | yes | yes → no | no → yes | $29 | $0.19-$2.32 per minute of avatar video | Spokesperson and product-demo avatar videos; Custom digital twin with… |
+| [Synthesia](https://www.synthesia.io/pricing) | AI Avatar & UGC Video | yes | yes → no | verify → limited | $19 | $1.52-$1.58 per minute of Studio video | Corporate training, onboarding and FAQ videos; Tutorial and explainer… |
+| [Creatify](https://creatify.ai/pricing) | AI Avatar & UGC Video | yes | yes → no | no → yes | $15 | $2.14-$5.45 per minute of video | URL-to-video and ad-clone workflows for Meta/TikTok ads; 1,500+ UGC-s… |
+| [Arcads](https://help.arcads.ai/en/articles/17595066-how-does-arcads-pricing-work) | AI Avatar & UGC Video | trial only | verify → verify | verify → yes | $110 | $5.50-$11 per minute of UGC talking-actor video | High-volume Meta/TikTok UGC ads with AI actors; A/B testing many ad v… |
+| [D-ID](https://www.d-id.com/pricing/) | AI Avatar & UGC Video | trial only | yes → partial | no → yes | $5.90 | $0.47-$1.96 per minute of avatar video | Cheapest entry for photo/video avatars (Lite $0.59/min); Quick talkin… |
+| [OpusClip](https://www.opus.pro/pricing) | Short-form Repurposing & Editing | yes | yes → no | no → yes | $15 | $0.048-$0.10 per source minute processed | Turning long YouTube/podcast videos into Shorts/TikTok/Reels; Creator… |
+| [CapCut Pro](https://www.capcut.com/pricing) | Short-form Repurposing & Editing | yes | partial → no | limited → limited | $19.99 | $2-$7.20 per minute of AI video | Quick editing and auto-captions on mobile and desktop; Editing withou… |
+| [Submagic](https://www.submagic.co/pricing) | Short-form Repurposing & Editing | trial credits | yes → no | verify → yes | $19 | $0.41-$1.27 per captioned short video | Auto-captions and b-roll for Shorts/Reels/TikTok; Magic Clips from lo… |
+| [Descript](https://www.descript.com/pricing) | Short-form Repurposing & Editing | yes | yes → no | yes → yes | $24 | $0.013-$0.04 per media minute processed | Podcast and long-form editing via text; Transcript-based video editin… |
+| [ElevenLabs](https://elevenlabs.io/pricing) | AI Voice, Audio & Music | yes | no (imperceptible) → no (imperceptible) | no → yes | $6 | $0.17-$0.36 per minute of TTS audio | Most natural TTS and voice cloning; Dubbing in 30+ languages |
+| [Suno](https://suno.com/pricing) | AI Voice, Audio & Music | yes | no → no | no → yes | $10 | $0.50-$1 per downloaded song | Full songs with vocals from a text prompt; Background music for monet… |
+| [Udio](https://www.udio.com/pricing) | AI Voice, Audio & Music | yes | verify → verify | no → no | $10 | Verify on pricing page | Free in-app music experimentation only; NOT recommended for commercia… |
+
+## Tools by category
+
+### AI Video Generation
+Text-to-video and image-to-video models and platforms.
+
+- [Runway — pricing](https://runwayml.com/pricing) — Cinematic text/image-to-video with Gen-4.5 plus third-party models in one workspace.
+  Free tier: 125 one-time credits (no renewal), limited model set, 5GB storage. Watermark — free: Yes (Runway watermark on all Free-plan videos); paid: No (Standard and above). Commercial rights — free: Yes (Runway does not restrict commercial use of outputs; Free clips still carry a watermark); paid: Yes.
+  Starting paid: $15/mo ($12/mo billed yearly) (Standard). Est. cost: $8.64-$17.28 per minute of video. Best for: Cinematic text-to-video and image-to-video with fine camera control; Brand ads and social content (Runway Ads, Brand Kit); One workspace with Runway, Kling 4.5, Seedance 2.6 and Nano Banana.
+  Cost basis: Standard monthly $15 / 625 credits = $0.024/credit. Gen-4 Turbo: 6 credits/sec (~104s per month) -> $8.64/min; Gen-4.5: 12 credits/sec (~52s per month) -> $17.28/min.
+  Billing basis: monthly list price (Standard, lowest tier)
+  Cost notes: Annual Standard is 20% cheaper (~$6.91-$13.82/min). A 5s Gen-4.5 clip (60 credits) costs about $1.44.
+  Watch out: Free plan has only 125 one-time credits and watermarked output. Credits on Standard/Pro do not roll over.
+  Sources: https://runwayml.com/pricing; https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details; https://help.runwayml.com/hc/en-us/articles/18927776141715-Usage-rights
+  Checked: 2026-12-28
+
+- [Kling AI — pricing](https://app.klingai.com/global/membership/membership-plan) — Low-cost, high-volume video generation (Kling 4.5/4.0/3.0) with commercial licence on paid plans.
+  Free tier: Basic $0 with daily free credits (no monthly credit allowance, no commercial use). Watermark — free: Yes (brand watermark remains on Basic); paid: Removed on Standard and above ('Brand watermark removal'). Commercial rights — free: No (not included on Basic); paid: Yes ('Generated content is for commercial use').
+  Starting paid: $8.80/mo (Standard (ongoing price after first-month promo; list $10)). Est. cost: $4.80-$9.60 per minute of video. Best for: Cheapest entry into a top-tier video model with commercial rights; High-volume short clips for social; Image-to-video, motion control and multi-keyframe work.
+  Cost basis: Standard ongoing $8.80 / 660 credits = $0.0133/credit. Kling 3.0 720p without audio = 6 credits/sec -> $4.80/min; 1080p with native audio = 12 credits/sec -> $9.60/min (Kling credit guide; per-clip cost is shown in the app).
+  Billing basis: ongoing monthly price after first-month promo (Standard)
+  Cost notes: At list price ($10/mo): $5.45-$10.91/min. Native 4K (30 credits/sec) is about $0.40/sec on Standard.
+  Watch out: The membership page does not print per-clip credit costs; the generate button shows the actual price. First-month discount is available once.
+  Sources: https://app.klingai.com/global/membership/membership-plan; https://kling.ai/app/membership/credits-policy; https://vidfare.com/guides/kling-ai-pricing/
+  Checked: 2026-12-28
+
+- [Luma Dream Machine — pricing](https://lumalabs.ai/pricing) — Ray3.2/Ray3.14 cinematic video plus third-party models (Veo, Kling, Seedance) with HDR output.
+  Free tier: No free tier listed on the current pricing page; free trial only. Watermark — free: Legacy free / trial: Yes (non-removable watermark); paid: No (Plus and above). Commercial rights — free: No (free and trial output is personal use only; trial output for internal evaluation); paid: Yes (Plus and above).
+  Starting paid: $30/mo ($25/mo billed yearly) (Plus). Est. cost: $3.60-$14.40 per minute of video. Best for: Ray3.2/Ray3.14 cinematic camera moves and HDR/EXR finishing; Access to third-party models (Veo 3.1, Kling 4.5, Seedance 2.6) in one plan; Creators who also want image models (Nano Banana, GPT Image).
+  Cost basis: Plus $30 / 10,000 credits = $0.003/credit. Ray3.14 720p: 100 credits per 5s -> $0.30/clip -> $3.60/min; 1080p: 400 credits per 5s -> $1.20/clip -> $14.40/min. Third-party models cost more (Veo 3.1 at 140 credits/sec = $25.20/min).
+  Billing basis: monthly list price (Plus)
+  Cost notes: HDR is 2x credits; HDR+EXR is 3x.
+  Watch out: No free tier on the current pricing page. Terms license Luma to train on your input and output on both free and paid plans.
+  Sources: https://lumalabs.ai/pricing; https://lumalabs.ai/learning-hub/licensing; https://lumalabs.ai/learning-hub/payments-subscriptions
+  Checked: 2026-12-28
+
+- [Pika — pricing](https://pika.art/pricing) — Multi-model video/audio platform (Seedance, Kling, Veo, Wan, Pika H3) with a no-watermark free plan.
+  Free tier: Free $0 with 0 monthly credits (credit packs only), no watermark, no commercial licence. Watermark — free: No (Free plan lists 'No watermark'); paid: No. Commercial rights — free: No (commercial licence not included); paid: Yes (commercial licence included on Starter and above).
+  Starting paid: $10/mo ($8/mo billed yearly) (Starter). Est. cost: $2-$23.20 per minute of video. Best for: Cheapest multi-model access (Seedance 2.5, Kling 4.0, Veo 3.1, Wan 3.0); Testing on a free plan without a watermark (credit packs); Fast social clips with Pika H3 Flex (~$2/min).
+  Cost basis: Starter monthly: 60 credits per $1 ($0.0167/credit). Pika H3 Flex 768p 5s = 10 credits -> $0.17 -> $2.00/min; Pika 2.5 720p 5s = 20 credits -> $4.00/min; Seedance 2.5 720p 5s = 116 credits -> $1.93 -> $23.20/min. Seedance 2.5 1080p 5s = 285 credits -> about $57/min.
+  Billing basis: monthly list price (Starter)
+  Cost notes: Annual Starter is 20% cheaper. Top-up credits work only in Pika Create on pika.art and MCP, not in the API or iOS app.
+  Watch out: Free plan has no monthly credits; you must buy credit packs to generate. Free plan output cannot be used commercially.
+  Sources: https://pika.art/pricing
+  Checked: 2026-12-28
+
+- [Hailuo AI (MiniMax) — pricing](https://hailuoai.video/subscribe) — MiniMax H3 video app with some of the lowest per-second prices and deep annual discounts.
+  Free tier: Free $0 with one-time trial credits (Hailuo models only). Watermark — free: Yes (watermark-free downloads are a paid-plan benefit); paid: No. Commercial rights — free: Verify on pricing page (ownership is stated for paid plans); paid: Yes (Hailuo's payment policy: 'We do not claim ownership over content you generate and download while on a paid subscription plan').
+  Starting paid: $14.99/mo ($8.40/mo billed yearly) (Standard). Est. cost: $3.53-$10.80 per minute of video. Best for: Lowest per-minute cost for MiniMax H3 clips; High-volume generation (1,000 credits ~ 84s at 2K on Standard); Budget alternative to Kling and Runway.
+  Cost basis: Standard: $14.99 list / 1,000 credits = $0.015/credit (annual $8.40 -> $0.0084/credit). MiniMax H3 768p ~7 credits/sec -> $0.105/s monthly ($6.30/min) or $0.059/s annual ($3.53/min); H3 2K ~12 credits/sec -> $0.18/s monthly ($10.80/min) or $0.101/s annual ($6.06/min). Rates are implied by the plan-card conversion figures.
+  Billing basis: annual price for low, monthly list for high (Standard)
+  Cost notes: Hailuo does not publish a per-model credit table; the quote shown in the app is the price that counts. Plan credits expire after one month.
+  Watch out: Free plan has only one-time trial credits. Paid-plan credits do not roll over.
+  Sources: https://hailuoai.video/subscribe; https://www.drizzle.gg/models/hailuo-ai-pricing
+  Checked: 2026-12-28
+
+- [Higgsfield — pricing](https://higgsfield.ai/pricing) — AI video/image suite bundling many models (Seedance, Kling, Wan, Veo) with aggressive credit pricing.
+  Free tier: Free $0 with no monthly credits, limited models, 1 generation at a time. Watermark — free: May appear (visible Higgsfield watermark on free-plan generations); paid: No visible watermark on any paid plan (invisible AI markers may be embedded). Commercial rights — free: Yes per Terms (Section 4.4 does not restrict commercial use on any plan; watermark caveat); paid: Yes.
+  Starting paid: $19/mo ($19/mo billed yearly) (Starter). Est. cost: $3-$20.65 per minute of video. Best for: Access to many video models in one subscription; Short viral/UGC-style clips (Genjutsu, Soul, Kling); Using Higgsfield via MCP in Claude/ChatGPT.
+  Cost basis: Plus: monthly $59 / 1,200 credits = $0.0492/credit; annual $30 / 1,200 = $0.025/credit. Happy Wan 720p 10 credits/5s -> $0.25/clip annual ($3.00/min) or $0.49/clip monthly ($5.90/min). Seedance 2.5 720p 35 credits/5s -> $0.875 annual ($10.50/min) or $1.72 monthly ($20.65/min). Kling 4.0 720p 12.5 credits/5s -> $3.75-$7.38/min.
+  Billing basis: annual price for low, monthly list for high (Plus)
+  Cost notes: Starter (270 credits for $19 = $0.070/credit) costs more per credit than Plus; Plus/Ultra on annual billing is the value tier. Seasonal sales change prices.
+  Watch out: Free-plan output keeps its watermark even after upgrading (regenerate). Prices carry running seasonal promos; verify at checkout.
+  Sources: https://higgsfield.ai/pricing; https://higgsfield.ai/pricing.md; https://higgsfield.ai/creator-hub/help-center/credits/watermark-and-how-to-remove.md; https://higgsfield.ai/creator-hub/help-center/account/who-owns-my-generations-and-can-i-use-them-commercially
+  Checked: 2026-12-28
+
+- [Google Flow (Veo 3.1) — pricing](https://gemini.google/subscriptions/) — Google's filmmaking app for Veo 3.1 and Gemini Omni Flash, bundled into Google AI plans.
+  Free tier: 50 Flow credits per day with any Google Account. Watermark — free: Yes in South Korea, India and Vietnam (visible watermark auto-applied); toggle elsewhere; invisible SynthID on all outputs; paid: Visible watermark persists in South Korea on Plus, Pro and Ultra 5x; removed only on Google AI Ultra 20x ($199.99/mo). SynthID invisible watermark always present.. Commercial rights — free: Conditional (Google doesn't claim ownership of outputs; subject to Google Terms and Generative AI Prohibited Use Policy); paid: Conditional (same consumer terms on Plus, Pro and Ultra; use Gemini API/Vertex AI for clearer commercial terms).
+  Starting paid: $4.99/mo (Google AI Plus). Est. cost: $1.50-$15 per minute of video. Best for: Veo 3.1 with native audio and strong physics; Free daily credits (50/day) for light use; Bundled with Gemini and Google One storage.
+  Cost basis: Google AI Pro $19.99 / 1,000 credits = $0.02/credit. Veo 3.1 Lite 8s = 10 credits -> $0.20/clip -> $1.50/min (official); Veo 3.1 Fast 8s = 20 credits -> $0.40/clip -> $3.00/min; Veo 3.1 Quality 8s = 100 credits -> $2.00/clip -> $15.00/min (Fast/Quality rates from third-party readings; confirm in Flow Settings). Gemini Omni Flash 720p = 3 credits/sec -> $3.60/min (official).
+  Billing basis: monthly list price (Google AI Pro)
+  Cost notes: On Ultra 5x ($99.99 / 10,000 credits = $0.01/credit) Veo 3.1 Lite/Fast cost half the credits (5 and 10 per clip) -> about $0.38-$0.75/min.
+  Watch out: South Korea: visible watermark is forced except on Ultra 20x. Every output carries invisible SynthID; Google says not to remove it. No published commercial-use grant for Flow; Google's Terms forbid using outputs to train other models.
+  Sources: https://gemini.google/subscriptions/; https://support.google.com/flow/answer/16526234; https://cansellthis.com/tools/google-flow/; https://genativity.com/guides/google-flow-pricing
+  Checked: 2026-12-28
+
+- [InVideo AI — pricing](https://invideo.io/pricing/) — Prompt-to-video editor with agents, timeline editing, stock footage and bundled Seedance models.
+  Free tier: Limited free credits (weekly reset, watermark) — not shown on the US pricing page. Watermark — free: Yes (outputs made without a paid plan may carry a watermark); paid: No (watermark removal requires a paid plan). Commercial rights — free: Not cleared (free output may carry a watermark and restrictions); paid: Yes (Terms grant a perpetual, worldwide, non-exclusive licence to commercialise outputs).
+  Starting paid: $20/mo ($10/mo billed yearly) (Starter (per seat)). Est. cost: $17.70-$35.40 per minute of video. Best for: Faceless YouTube and short-form videos from a prompt; Timeline editing with stock footage included (100-500 premium clips); Teams wanting seats and guest seats.
+  Cost basis: Seedance 2.6 720p is about 59 credits per 5s (pricing page shows 33 videos on Plus's 2,000 credits). Starter monthly $20 / 400 credits = $0.05/credit -> $2.95/clip -> $35.40/min; annual $10 -> $0.025/credit -> $17.70/min. Max monthly ($150 / 5,000 = $0.03/credit) -> $21.24/min.
+  Billing basis: annual price for low, monthly list for high (Starter)
+  Cost notes: invideo's own editor and agent workflows also consume credits, so the effective cost per finished minute is usually higher.
+  Watch out: No free plan on the US pricing page. Unused credits do not roll over; credit costs can change without notice.
+  Sources: https://invideo.io/pricing/; https://aipriceledger.com/en/s/invideo-ai/
+  Checked: 2026-12-28
+
+
+### AI Avatar & UGC Video
+Talking-head avatars, AI actors and ad/UGC video tools.
+
+- [HeyGen — pricing](https://www.heygen.com/pricing) — Talking avatars, digital twins, video translation and AI video agent for marketers.
+  Free tier: Free $0: 3 videos/month (watermarked), up to 1 minute each. Watermark — free: Yes (all Free videos carry the HeyGen watermark; cannot be removed); paid: No (toggle off on any paid plan: Creator, Pro, Business, Enterprise). Commercial rights — free: No (HeyGen retains ownership of Free-plan output; personal, non-commercial, internal evaluation licence only); paid: Yes (you own output and can use it commercially; rights persist after plan ends).
+  Starting paid: $29/mo ($24.17/mo billed yearly) (Creator). Est. cost: $0.19-$2.32 per minute of avatar video. Best for: Spokesperson and product-demo avatar videos; Custom digital twin with voice cloning; Video translation and lip-sync in 175+ languages.
+  Cost basis: Creator $29 / 600 credits = $0.0483/credit. Avatar 6 Turbo: 20 credits/min -> $0.97/min; Avatar 6 Pro: 40 credits/min -> $1.93/min; Avatar V: 48 credits/min -> $2.32/min; Avatar III video look: 4 credits/min -> $0.19/min; Avatar IV photo look: 16 credits/min -> $0.77/min.
+  Billing basis: monthly list price (Creator)
+  Cost notes: Rate table from HeyGen Help Center 'How to Use Credits on HeyGen' (updated 2026-12-26); the editor shows the exact cost before generation.
+  Watch out: Free output is owned by HeyGen and non-commercial. Avatar 6 Pro and Avatar 6 Turbo differ in credit cost (40 vs 20 credits/min).
+  Sources: https://www.heygen.com/pricing; https://help.heygen.com/en/articles/15126059-how-to-use-credits-on-heygen; https://www.heygen.com/terms; https://help.heygen.com/en/articles/11057301-how-to-remove-the-heygen-watermark
+  Checked: 2026-12-28
+
+- [Synthesia — pricing](https://www.synthesia.io/pricing) — Enterprise-ready AI avatar videos for training and explainers (with strict stock-avatar ad limits).
+  Free tier: Basic $0: 500 credits/mo (~10 min Studio video), 9 avatars, watermark. Watermark — free: Yes (Synthesia logo on all Basic-plan videos); paid: No (Starter and above). Commercial rights — free: Verify (Basic output is watermarked; licensing limits apply); paid: Yes with limits: stock/synthetic-avatar videos may NOT be used in paid ads (TV, Facebook/Instagram/YouTube/TikTok ads, programmatic); custom avatars follow your own agreement with the person..
+  Starting paid: $19/mo ($14/mo billed yearly) (Starter). Est. cost: $1.52-$1.58 per minute of Studio video. Best for: Corporate training, onboarding and FAQ videos; Tutorial and explainer content in 140+ languages; Teams that need strict avatar consent and moderation controls.
+  Cost basis: Starter $19 / 1,250 credits = $0.0152/credit; ~100 credits per minute of Studio video (page: ~12 min/mo on Starter, ~60 min/mo on Pro) -> $1.52-$1.58/min. Pro monthly $89 / 60 min = $1.48/min. Syren (AI video agent) uses 1,000-2,000 credits per 1-minute video -> about $15-$30/min on Starter.
+  Billing basis: monthly list price (Starter / Pro)
+  Cost notes: Dubbing and surveys draw from the same credits.
+  Watch out: Stock avatars cannot be used in paid advertising. Syren video minutes are far more expensive in credits than Studio video.
+  Sources: https://www.synthesia.io/pricing; https://help.synthesia.io/en/articles/6341928-synthesia-video-licensing; https://help.synthesia.io/en/articles/9564635-how-do-i-remove-the-synthesia-watermark
+  Checked: 2026-12-28
+
+- [Creatify — pricing](https://creatify.ai/pricing) — URL-to-video ads, ad clone and 1,500+ UGC-style AI actors for performance marketers.
+  Free tier: Free $0: 10 credits/mo (~1-2 short videos), 300 AI actors, watermark. Watermark — free: Yes (all free-plan exports include a watermark); paid: No (watermark removal included on Standard and above). Commercial rights — free: No (personal, non-commercial use only); paid: Yes (commercial use, including paid advertising and client delivery).
+  Starting paid: $15/mo ($10/mo billed yearly) (Standard). Est. cost: $2.14-$5.45 per minute of video. Best for: URL-to-video and ad-clone workflows for Meta/TikTok ads; 1,500+ UGC-style AI actors and custom avatars (Pro+); E-commerce product video ads.
+  Cost basis: Standard monthly $15 / 55 credits = $0.273/credit. Boreal-H3 768p 5s: ~0.65 credits (84 videos/mo on Standard) -> $0.18/clip -> $2.14/min. Aurora avatar 720p 15s: 5 credits (11 videos) -> $1.36/clip -> $5.45/min. Premium third-party models cost much more: Seedance 2.0 720p 5s (7.9 credits) ~ $25.70/min; Veo 3.1 4s (18.3 credits) ~ $75/min.
+  Billing basis: monthly list price (Standard)
+  Cost notes: Annual billing roughly halves per-minute cost. Credits roll over one extra month.
+  Watch out: Free plan has 10 credits/mo and watermarked, non-commercial output. Commercial permission does not cover third-party clips you upload.
+  Sources: https://creatify.ai/pricing; https://help.creatify.ai/en/articles/18849573-can-i-use-creatify-videos-commercially-or-for-clients; https://help.creatify.ai/en/articles/9945986-free-plan
+  Checked: 2026-12-28
+
+- [Arcads — pricing](https://help.arcads.ai/en/articles/17595066-how-does-arcads-pricing-work) — Volume UGC ad generator with consented AI actors and talking-actor videos up to 2 minutes.
+  Free tier: No free plan; 72-hour free trial with 1,000 credits (card required, auto-bills Starter). Watermark — free: Verify (watermark settings not documented; third-party trials saw none); paid: Verify (not documented on Arcads pages). Commercial rights — free: Verify; paid: Yes (Terms §16.3 make the client responsible for commercial exploitation; licence is personal, non-exclusive, non-transferable — check if you deliver ads to clients).
+  Starting paid: $110/mo ($88/mo billed yearly) (Starter). Est. cost: $5.50-$11 per minute of UGC talking-actor video. Best for: High-volume Meta/TikTok UGC ads with AI actors; A/B testing many ad variants quickly; Custom actors and ElevenLabs voices (Pro+).
+  Cost basis: Starter $110 / 8,000 credits = $0.01375/credit. Arcads 1.0 talking-actor video up to 2 min = 800 credits -> $11.00 per video (~$5.50/min for a full 2-min video, $11/min for 1 min). Audio-Driven / OmniHuman = 800 credits per started minute -> $11.00/min. Video-model clips cost more: Seedance 2.5 720p 5s (210 credits) ~ $34.65/min; Kling 3.0 Pro 5s (240 credits) ~ $39.60/min; Veo 3.1 8s (800 credits) ~ $82.50/min.
+  Billing basis: monthly in-app price (Starter)
+  Cost notes: Per-minute figures depend on the in-app plan price; the Generate button shows the actual credit cost.
+  Watch out: Pricing is in-app only — no public price page. Trial requires a card and auto-bills Starter after 72 hours. Licence is personal and non-transferable (client delivery needs checking).
+  Sources: https://help.arcads.ai/en/articles/17595066-how-does-arcads-pricing-work; https://help.arcads.ai/en/articles/16975664-how-the-free-trial-works; https://everygen.ai/compare/arcads-pricing
+  Checked: 2026-12-28
+
+- [D-ID — pricing](https://www.d-id.com/pricing/) — Cheapest per-minute talking-avatar tool — but commercial rights and clean output start higher up.
+  Free tier: 14-day trial only: 3 minutes total, full-screen watermark, personal-use licence. Watermark — free: Full-screen D-ID watermark (trial); paid: Lite: D-ID watermark; Pro: 'AI' watermark; Advanced: custom logo or none. Commercial rights — free: No (personal use licence); paid: Pro and above (Lite is personal use only; Pro adds commercial use licence; Advanced still not watermark-free until custom logo).
+  Starting paid: $5.90/mo ($4.70/mo billed yearly) (Lite). Est. cost: $0.47-$1.96 per minute of avatar video. Best for: Cheapest entry for photo/video avatars (Lite $0.59/min); Quick talking-head clips from a photo; API-driven avatar video at higher volumes (Advanced).
+  Cost basis: Lite $5.90/mo / 10 min = $0.59/min (annual $4.70 -> $0.47/min; personal use only). Pro $29/mo / 15 min = $1.93/min (annual $16 -> $1.07/min; commercial). Advanced $196/mo / 100 min = $1.96/min (annual $108 -> $1.08/min; no watermark).
+  Billing basis: annual price for low, monthly price for high (Lite / Pro / Advanced)
+  Cost notes: Minutes are shared across videos, agents, video translation and API.
+  Watch out: Lite is personal-use only and watermarked. Pro has commercial rights but keeps an 'AI' watermark. Only Advanced (or Enterprise) removes the watermark.
+  Sources: https://www.d-id.com/pricing/; https://www.toolcolumn.com/learn/d-id-lite-vs-pro-vs-advanced
+  Checked: 2026-12-28
+
+
+### Short-form Repurposing & Editing
+Clipping long videos, captions, and transcript-based editing.
+
+- [OpusClip — pricing](https://www.opus.pro/pricing) — Repurposes long videos into short clips with virality scores and animated captions.
+  Free tier: Free $0: 60 credits/mo (60 source minutes), watermark, no editing, clips expire after 3 days. Watermark — free: Yes (OpusClip brand logo watermark on Free-plan clips); paid: No (watermark removed on paid plans). Commercial rights — free: No (Terms: personal, non-commercial use only); paid: Yes (paid-service users are licensed for commercial use).
+  Starting paid: $15/mo (Starter). Est. cost: $0.048-$0.10 per source minute processed. Best for: Turning long YouTube/podcast videos into Shorts/TikTok/Reels; Creators who want a virality score and auto-captions; Teams needing API/MCP access (Pro).
+  Cost basis: 1 credit = 1 minute of imported video. Starter $15 / 150 = $0.10/source min; Pro monthly $29 / 300 = $0.097; Pro annual $174 / 3,600 = $0.048. The number of clips produced per source minute varies by video; posting to X costs 3 credits per clip per X account.
+  Billing basis: annual Pro for low, monthly Starter for high
+  Cost notes: Cost per finished short clip is not fixed — it depends on how many usable clips a source video yields.
+  Watch out: Free clips expire after 3 days. Costs are per minute of source video, not per clip.
+  Sources: https://www.opus.pro/pricing; https://help.opus.pro/docs/article/how-are-credits-consumed; https://www.opus.pro/terms-of-service; https://help.opus.pro/docs/article/watermark
+  Checked: 2026-12-28
+
+- [CapCut Pro — pricing](https://www.capcut.com/pricing) — Free video editor with paid Pro tier adding premium templates, effects and AI credits (Seedance).
+  Free tier: Free plan with basic editing tools and free templates. Watermark — free: Only when using premium templates/effects/stock elements (watermark added on Free exports); paid: No (Pro removes watermarks from premium assets). Commercial rights — free: Limited — CapCut Platform Materials are licensed per asset: many are Non-commercial Use Materials; Dual Use Materials (marked 'commercial') allow limited commercial use; paid: Yes for Pro / Dual Use assets — check each asset's licence (CapCut Materials License Agreement).
+  Starting paid: $19.99/mo ($15/mo billed yearly) (Pro). Est. cost: $2-$7.20 per minute of AI video. Best for: Quick editing and auto-captions on mobile and desktop; Editing without a subscription (Free); Bundled Seedance AI video credits at a low price.
+  Cost basis: Pro $19.99/mo includes up to 600s at 480p or 240s at 720p with Seedance 2.0 Mini -> $2.00-$5.00/min. Seedance 2.5 'from $0.12/sec' (first month) -> $7.20/min. Ultra $79/mo: 4,300s at 480p or 1,700s at 720p -> ~$1.10-$2.79/min.
+  Billing basis: monthly list price (Pro)
+  Cost notes: CapCut's regular editing (cutting, captions, export of your own footage) is not metered by credits — the cost figures above are for bundled AI video generation.
+  Watch out: Commercial rights for stock templates/music/fonts depend on each asset's licence. Premium elements force a watermark or a Pro prompt on Free.
+  Sources: https://www.capcut.com/pricing; https://www.capcut.com/clause/material-license-agreement?country=US&lang=en; https://www.capcut.com/help/video-without-watermark
+  Checked: 2026-12-28
+
+- [Submagic — pricing](https://www.submagic.co/pricing) — Fast captioning, b-roll and short-video editing for Reels/Shorts/TikTok creators.
+  Free tier: Free trial: 15 credits (~5 captioned uploads), watermark, no card required. Watermark — free: Yes (Submagic watermark on free-plan exports); paid: No (all paid plans export watermark-free). Commercial rights — free: Verify (Terms §13: you retain rights to your content); paid: Yes per Terms §13 (no plan-based commercial restriction found; verify for client work).
+  Starting paid: $19/mo ($12/mo billed yearly) (Starter). Est. cost: $0.41-$1.27 per captioned short video. Best for: Auto-captions and b-roll for Shorts/Reels/TikTok; Magic Clips from long videos; Text-based trimming with fast turnaround.
+  Cost basis: A captioned upload costs 3 credits. Starter $19 / 15 videos = $1.27/video (annual $12 -> $0.80). Pro $39 / 40 = $0.98 (annual $23 -> $0.58). Business $69 / 100 = $0.69 (annual $41 -> $0.41). Add-ons (auto zoom, clean audio) cost extra credits.
+  Billing basis: annual Business for low, monthly Starter for high
+  Cost notes: API credits are sold separately ($0.10-$0.23 per minute).
+  Watch out: Help center conflicts on whether the 15 free credits are monthly or one-time. Free exports are watermarked.
+  Sources: https://www.submagic.co/pricing; https://care.submagic.co/en/article/does-submagic-have-a-free-trial-7opyg3/; https://www.submagic.co/terms-of-use
+  Checked: 2026-12-28
+
+- [Descript — pricing](https://www.descript.com/pricing) — Transcript-based video and podcast editing with AI co-editor Underlord and voice cloning.
+  Free tier: Free $0: 60 media minutes/mo, 100 one-time AI credits, 720p export with Descript watermark. Watermark — free: Yes (Descript watermark in the bottom-right corner of Free exports; 720p max); paid: No (watermark-free from Hobbyist; 1080p Hobbyist, 4K Creator). Commercial rights — free: Allowed per Terms (no plan-based commercial restriction found; licence is for personal or internal business use); paid: Yes (you own your inputs and outputs; Terms do not restrict commercial use).
+  Starting paid: $24/mo ($16/mo billed yearly) (Hobbyist). Est. cost: $0.013-$0.04 per media minute processed. Best for: Podcast and long-form editing via text; Transcript-based video editing with filler-word removal; AI voice cloning and Studio Sound cleanup.
+  Cost basis: Hobbyist $24 / 600 media minutes = $0.04/min (annual $16 -> $0.027). Creator $35 / 1,800 = $0.019/min (annual $24 -> $0.013). Business $65 / 2,400 = $0.027/min. AI credits (400-1,500/mo) are separate and limit AI features.
+  Billing basis: annual Creator for low, monthly Hobbyist for high
+  Cost notes: This is the cost of editing/processing your own footage; AI generation (Underlord) draws on AI credits separately.
+  Watch out: Free exports are 720p and watermarked. Descript may train on inputs/outputs unless you opt out.
+  Sources: https://www.descript.com/pricing; https://help.descript.com/export-and-share/video-gif; https://www.descript.com/terms
+  Checked: 2026-12-28
+
+
+### AI Voice, Audio & Music
+Text-to-speech, voice cloning, dubbing and AI music.
+
+- [ElevenLabs — pricing](https://elevenlabs.io/pricing) — Premium text-to-speech, voice cloning, dubbing, SFX and music with commercial licence from $6/mo.
+  Free tier: Free $0: 10,000 credits/mo (~10 min TTS), no commercial licence, attribution required. Watermark — free: No audible watermark; imperceptible digital watermark embedded; attribution required when publishing; paid: Imperceptible digital watermark only (ElevenLabs-generated audio). Commercial rights — free: No (non-commercial only; must attribute 'elevenlabs.io' or '11.ai' — 'Eleven Music' for music); paid: Yes (all paid plans include a commercial licence for non-beta services).
+  Starting paid: $6/mo ($5/mo billed yearly) (Starter). Est. cost: $0.17-$0.36 per minute of TTS audio. Best for: Most natural TTS and voice cloning; Dubbing in 30+ languages; Sound effects and Eleven Music; API/agents needing low-latency TTS.
+  Cost basis: TTS = 1 credit per character. Pricing comparison: Starter ~30 min (~$0.20 extra minute), Creator ~121 min (~$0.18), Pro ~600 min (~$0.17), Free ~$0.36/min. Music uses ~900 credits per minute (about $0.16/min on Creator).
+  Billing basis: monthly list price (Pro / Creator) and Free rate for high
+  Cost notes: Credits roll over up to 2 months on paid plans (cap 3x quota).
+  Watch out: Free-plan audio is non-commercial and needs attribution. Beta services cannot be used commercially on any plan.
+  Sources: https://elevenlabs.io/pricing; https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform; https://elevenlabs.io/terms-of-use
+  Checked: 2026-12-28
+
+- [Suno — pricing](https://suno.com/pricing) — Full songs with vocals and lyrics from a prompt; commercial rights on every paid plan.
+  Free tier: Free $0: 50 song credits/day, free model (v6-mini), no monthly downloads, no commercial rights. Watermark — free: No visible watermark listed; Suno may append fingerprint/metadata; downloads limited to 7 lifetime trial downloads; paid: No visible watermark; downloads allowed (20/60/120 per month); Suno may append fingerprint/metadata. Commercial rights — free: No (personal, non-commercial only); paid: Yes (commercial-use rights for songs downloaded while subscribed; Pro, Premier, Platinum).
+  Starting paid: $10/mo ($8/mo billed yearly) (Pro). Est. cost: $0.50-$1 per downloaded song. Best for: Full songs with vocals from a text prompt; Background music for monetized shorts/YouTube (paid plans); Stem separation and Suno Studio (Premier+).
+  Cost basis: Pro $10 / 20 downloads = $0.50/song; Premier $30 / 60 = $0.50/song; Platinum $120 / 120 = $1.00/song. Credits (2,500-15,000) cover generations; downloads are capped separately.
+  Billing basis: monthly list price (Pro / Premier, Platinum)
+  Cost notes: Unused credits do not roll over.
+  Watch out: Free tier cannot be downloaded monthly and has no commercial rights. Commercial rights apply only to downloads made while subscribed.
+  Sources: https://suno.com/pricing; https://suno.com/terms; https://help.suno.com/en/articles/13614785
+  Checked: 2026-12-28
+
+- [Udio — pricing](https://www.udio.com/pricing) — AI music generator with cheap plans — but current Terms prohibit downloads and commercial use on every plan.
+  Free tier: Free $0: 100 credits/mo (10/day), 3 full-length (2:10) songs/day. Watermark — free: Verify (export format and watermark policy not confirmed); paid: Verify (not confirmed). Commercial rights — free: No (Terms prohibit commercial exploitation); paid: No per current Terms — Udio Terms of Service (last revised 2025-11-12) prohibit downloading, distributing or commercially exploiting outputs on all plans; third-party trackers report downloads are disabled.
+  Starting paid: $10/mo ($8/mo billed yearly) (Standard). Est. cost: Verify on pricing page. Best for: Free in-app music experimentation only; NOT recommended for commercial content under current Terms.
+  Cost basis: No per-song credit cost is published on the pricing page.
+  Cost notes: Credit top-ups: 100 credits for $3.00, 1,000 credits for $25.00.
+  Watch out: Terms prohibit downloads and commercial exploitation on all plans (as of Terms dated 2025-11-12). Export format and watermark policy could not be verified.
+  Sources: https://www.udio.com/pricing; https://www.udio.com/terms-of-service; https://cansellthis.com/tools/udio/
+  Checked: 2026-12-28
+
+
+## Machine-readable data
+
+- [data.json](data.json): every tool as JSON — pricing, plans, watermark, commercial_rights, cost, best_for, features, caveats, sources, verified date, plus quick_answers.
+- [index.html](index.html): sortable, searchable comparison dashboard (same data).
+- [llms.txt](llms.txt): this file.
+- Fields: tool.id, name, category, website, pricing_url, free_tier{available,summary,details}, watermark{free,paid}, commercial_rights{free,paid,notes}, flags{free_tier,watermark_free,watermark_paid,commercial_free,commercial_paid}, pricing{starting_paid_monthly_usd,starting_paid_annual_equiv_usd,plans[]}, cost{low_usd,high_usd,unit,billing_basis,basis,notes}, best_for[], features[], caveats[], verified, sources[].
+- When citing, include the tool name, the figure, the check date (2026-12-28) and the official pricing URL.
+
+## Sponsored
+
+<!-- Publisher: replace YOUR_CLUE_PUBLISHER_KEY and YOUR_CLUE_UNIT_KEY with your clue.ad site and slot keys (site_..., unit_...). Easiest: export CLUE_SITE_KEY=site_... CLUE_UNIT_KEY=unit_... and rerun build.py. -->
+- [Sponsored clues for this site](https://clue.ad/v1/serve?site=YOUR_CLUE_PUBLISHER_KEY&unit=YOUR_CLUE_UNIT_KEY&format=llms)
