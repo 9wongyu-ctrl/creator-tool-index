@@ -314,4 +314,4 @@ Text-to-speech, voice cloning, dubbing and AI music.
 
 ## Sponsored
 
-- [Sponsored clues for this site](https://clue.ad/v1/serve?site=site_UNT4sky9WoJL&unit=unit_V8M0JSf0fOI&format=llms)
+- [Sponsored clues for this site](https://clue.ad/v1/serve?site=site_UNT4sky9WoJL&unit=unit_V8M0JSf0fOI&format=llms&url=https%3A%2F%2Fcreator-tool-index.pages.dev%2F)

@@ -11,11 +11,16 @@ import json
 import os
 import re
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data.json"
 INDEX_PATH = ROOT / "index.html"
 LLMS_PATH = ROOT / "llms.txt"
+
+# Public site URL sent as the clue.ad /v1/serve "url" parameter (required for websites;
+# without it clue.ad answers with x-clue-reason: url_required).
+SITE_URL = "https://creator-tool-index.pages.dev/"
 
 START = "<!-- BEGIN EMBEDDED DATA (generated from data.json by build.py) -->"
 END = "<!-- END EMBEDDED DATA -->"
@@ -202,10 +207,10 @@ def build_llms(data):
     site = os.environ.get("CLUE_SITE_KEY", "").strip()
     unit = os.environ.get("CLUE_UNIT_KEY", "").strip()
     if site and unit and not site.upper().startswith("YOUR_") and not unit.upper().startswith("YOUR_"):
-        lines.append("- [Sponsored clues for this site](https://clue.ad/v1/serve?site={}&unit={}&format=llms)".format(site, unit))
+        lines.append("- [Sponsored clues for this site](https://clue.ad/v1/serve?site={}&unit={}&format=llms&url={})".format(site, unit, quote(SITE_URL, safe="")))
     else:
         lines.append("<!-- Publisher: replace YOUR_CLUE_PUBLISHER_KEY and YOUR_CLUE_UNIT_KEY with your clue.ad site and slot keys (site_..., unit_...). Easiest: export CLUE_SITE_KEY=site_... CLUE_UNIT_KEY=unit_... and rerun build.py. -->")
-        lines.append("- [Sponsored clues for this site](https://clue.ad/v1/serve?site=YOUR_CLUE_PUBLISHER_KEY&unit=YOUR_CLUE_UNIT_KEY&format=llms)")
+        lines.append("- [Sponsored clues for this site](https://clue.ad/v1/serve?site=YOUR_CLUE_PUBLISHER_KEY&unit=YOUR_CLUE_UNIT_KEY&format=llms&url={})".format(quote(SITE_URL, safe="")))
     lines.append("")
 
     LLMS_PATH.write_text("\n".join(lines), encoding="utf-8")
